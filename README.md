@@ -83,3 +83,5 @@
 - 40 - [Self-Organizing Maps (SOM)](https://github.com/thommaskevin/TinyML/tree/main/40_SOM)
 
 - 41 - [Extremely Randomized Trees (ERT)](https://github.com/thommaskevin/TinyML/tree/main/41_ERT)
+
+- 42 - [Variational Autoencoder (VAE)](https://github.com/thommaskevin/TinyML/tree/main/42_VAE)

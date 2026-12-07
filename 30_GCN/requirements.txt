@@ -1,4 +1,4 @@
-torch==2.8.0
+torch==2.13.0
 torch-geometric==2.6.1
 torchaudio==2.8.0
 torchvision==0.23.0
